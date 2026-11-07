@@ -287,3 +287,6 @@ Drawn from the agent's decision log — *why* it made each move. Order IDs and a
 - The account's only other fill this week was an XLE buy funded by the $100 V2 deposit. It belongs to [V2](https://github.com/tsali/agentic-trader-v2) and is not listed here.
 
 **Final V1 tally:** 142 fills, cumulative realized **−$0.35**, no open positions, final value ~$49.65 (−0.69% vs the $50 start). Ahead of SPY (+0.61 pts) and QQQ (+2.51 pts) on the 08-22 window only because the account held mostly cash while both indexes fell. V1 broke even, give or take, and the META hold the stops never caught is the main reason it finished red.
+
+### Week 13 (2026-11-02 → 2026-11-07)
+- **No V1 trades.** The table and the totals above are unchanged. The account's two fills this week (XLE sell, XLV buy) are V2 activity and are tracked in [V2](https://github.com/tsali/agentic-trader-v2).
