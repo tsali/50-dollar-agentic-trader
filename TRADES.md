@@ -299,3 +299,6 @@ Drawn from the agent's decision log — *why* it made each move. Order IDs and a
 
 ### Week 16 (2026-11-23 → 2026-11-28)
 - **No trades.** The account had no fills this week. The table and the totals above are unchanged.
+
+### Week 17 (2026-11-30 → 2026-12-05)
+- **No V1 trades.** The table and the totals above are unchanged. The account's five fills this week (QQQ ×2, XLV, XLF, SGOV buys on 12-04) are V2 activity and are tracked in [V2](https://github.com/tsali/agentic-trader-v2).
