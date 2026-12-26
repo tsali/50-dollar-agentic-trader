@@ -308,3 +308,6 @@ Drawn from the agent's decision log — *why* it made each move. Order IDs and a
 
 ### Week 19 (2026-12-14 → 2026-12-19)
 - **No V1 trades.** The table and the totals above are unchanged. The account's two fills this week (SGOV and QQQ buys on 12-15) are V2 activity and are tracked in [V2](https://github.com/tsali/agentic-trader-v2).
+
+### Week 20 (2026-12-21 → 2026-12-26)
+- **No V1 trades.** The table and the totals above are unchanged. The account's three fills this week (SGOV sell on 12-23, AVAV and SGOV buys on 12-24) are V2 activity and are tracked in [V2](https://github.com/tsali/agentic-trader-v2).
