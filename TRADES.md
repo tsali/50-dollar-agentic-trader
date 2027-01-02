@@ -184,22 +184,19 @@ Every trade the agent has made since inception, oldest first. All orders were pl
 | AA | −$0.28 |
 | AG | −$0.29 |
 | SMR | −$0.29 |
-| META (3 round-trips, closed) | −$0.39 |
 | TSLA (2 round-trips) | −$0.43 |
 | INTC | −$0.50 |
 | ASTS | −$0.53 |
 | NBIS (4 round-trips) | −$0.81 |
 | HOOD (3 round-trips) | −$1.01 |
-| **Total realized** | **+$0.64** |
+| META (4 round-trips, closed) | −$1.38 |
+| **Total realized** | **−$0.35** |
 
-*Each name's row is rounded to the cent, so the rows may not add up exactly to the total. The total is +$0.50 through 10-03 plus the exact +$0.137 realized on 10-06 → 10-13.*
+*Each name's row is rounded to the cent, so the rows may not add up exactly to the total. The total is +$0.50 through 10-03 plus the exact +$0.137 realized on 10-06 → 10-13, less the $0.99 META loss on 10-26.*
 
-## Open positions (as of 2026-10-24)
+## Open positions
 
-| Symbol | Shares | Cost | Now | Unrealized |
-|:------:|-------:|-----:|----:|:----------:|
-| META | 0.008592 | ~$6.43 | ~$5.50 | −$0.93 |
-| **Total** | | **~$6.43** | **~$5.50** | **−$0.93** |
+None. V1's last position (META) was sold on 2026-10-26.
 
 ## Per-Position Reasoning (the agent's own logic)
 
@@ -311,3 +308,7 @@ Drawn from the agent's decision log — *why* it made each move. Order IDs and a
 
 ### Week 20 (2026-12-21 → 2026-12-26)
 - **No V1 trades.** The table and the totals above are unchanged. The account's three fills this week (SGOV sell on 12-23, AVAV and SGOV buys on 12-24) are V2 activity and are tracked in [V2](https://github.com/tsali/agentic-trader-v2).
+
+### Week 21 (2026-12-28 → 2027-01-02)
+- **No V1 trades.** The trade table and header totals are unchanged. The account's one fill this week (AVAV sell on 12-31) is V2 activity and is tracked in [V2](https://github.com/tsali/agentic-trader-v2).
+- **Correction:** the realized-by-name and open-positions tables above still showed 2026-10-24 figures. They now include the 10-26 META sale, matching the header.
